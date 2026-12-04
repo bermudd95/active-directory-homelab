@@ -29,6 +29,16 @@
 - [ ] Screenshots captured under `screenshots/`
 - [ ] Notes updated in `notes.md`
 
+## Scripts
+
+PowerShell helpers live in [`scripts/`](scripts/):
+
+- `New-IronwoodLabStructure.ps1` — OUs and groups
+- `New-IronwoodSampleUsers.ps1` — sample accounts
+- `Invoke-IronwoodAdminTasks.ps1` — reset / unlock / disable practice
+
+See [`scripts/README.md`](scripts/README.md).
+
 ## Evidence
 
 Store screenshots with short descriptive names, for example:
